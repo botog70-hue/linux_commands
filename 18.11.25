@@ -1,0 +1,25 @@
+pwd = Know Your Starting Point (Current Directory)
+
+ls = This lists all files and folders in your current directory.
+
+ls -l = To see more details
+
+ls -a = To include hidden files (starting with dot)
+
+cd documents = To go into a folder (example: Documents)
+
+cd .. = To go back one level
+
+cd ~ = To go straight back to your home folder
+
+cd /var/log = To go to a full path directly (example: /var/log)
+
+mkdir TestFolder = Make a new folder called “TestFolder”
+
+rmdir TestFolder = Remove an empty folder called “TestFolder”
+
+touch testfile.txt = Create a new empty file named “testfile.txt”
+
+rm testfile.txt = Remove the file
+
+cat readme.txt = To view text on the screen from a file (example: readme.txt)
