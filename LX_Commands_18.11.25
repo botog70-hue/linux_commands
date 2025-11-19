@@ -23,3 +23,5 @@ touch testfile.txt = Create a new empty file named “testfile.txt”
 rm testfile.txt = Remove the file
 
 cat readme.txt = To view text on the screen from a file (example: readme.txt)
+
+
