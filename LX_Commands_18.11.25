@@ -36,6 +36,78 @@ mkdir folder {1..10} = create 10 folders
 
 rmdir folder {1..10} remove 10 folders
 
+sudo useradd -m john = Use the useradd command to create a new user,The -m flag creates a home directory for the user.
+
+sudo passwd john = Use the passwd command
+
+sudo groupadd developers = Create a New Group
+
+id john = Verify User and Group Membership, This displays the user’s UID, GID, and group memberships.
+
+ps aux = List Running Processes,This displays all running processes with details.
+
+top = Monitor Processes in Real-Time, press q to quit
+
+kill {ID (PID)} Find the process ID (PID) with ps aux and use the kill command " kill123 "
+
+ifconfig or ip addr = Check Network Interfaces
+
+ping google.com = Test Connectivity, Press Ctrl+C to stop.
+
+netstat -tuln = View Network Statistics: 
+
+    -t: TCP connections
+
+    -u: UDP connections
+
+    -l: Listening ports
+
+    -n: Numeric addresses
+
+
+grep "error" /var/log/syslog = Search for Text Patterns
+
+SYSTEM SECURITY, firewall security________________________________________
+Step-by-Step Guide
+
+    Set Up a Firewall with UFW
+
+        Install UFW (Uncomplicated Firewall):
+
+bash
+sudo apt install ufw
+
+Enable the firewall:
+
+bash
+sudo ufw enable
+
+Allow SSH:
+
+bash
+sudo ufw allow ssh
+
+Use SSH for Secure Remote Access
+
+    Install SSH server:
+
+bash
+sudo apt install openssh-server
+
+Connect to another machine:
+
+bash
+ssh username@hostname
+Example Output:
+
+text
+Firewall is active and enabled on system startup
+___________________________________________________
+
+top = Monitor System Performance, press q to quit
+
+
+
 
 
 
