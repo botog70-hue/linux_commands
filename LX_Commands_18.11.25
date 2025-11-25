@@ -67,6 +67,24 @@ netstat -tuln = View Network Statistics:
 
 grep "error" /var/log/syslog = Search for Text Patterns
 
+top = Monitor System Performance, press q to quit
+
+whoami = shows which user you are
+
+id = shows your user ID, groups, etc
+
+who OR w = see who is logged into the system
+
+uname -a = system info (kernel, architecture)
+
+ps aux = list running processes
+
+top = live process view (CPU, RAM).
+
+ip a = show IP addresses and interfaces (newer than ifconfig
+
+
+
 SYSTEM SECURITY, firewall security________________________________________
 Step-by-Step Guide
 
@@ -104,7 +122,7 @@ text
 Firewall is active and enabled on system startup
 ___________________________________________________
 
-top = Monitor System Performance, press q to quit
+
 
 
 
